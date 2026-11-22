@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>REHAN STORE | ريحان ستور — كروشيه هاند ميد حسب الطلب</title>
+<meta name="description" content="REHAN STORE — كروشيه وهاند ميد صُنع بحب. كل قطعة تتنفذ حسب اللون والمقاس اللي يناسبك. كارديجان، بلوفرات، قفازات، سكارف، أطفال ومكرمية. الشحن متاح لجميع محافظات مصر.">
+<meta name="theme-color" content="#3A2A1C">
+<meta property="og:type" content="website">
+<meta property="og:title" content="REHAN STORE — قطعة تشبهك… صُنعت بحب">
+<meta property="og:description" content="كروشيه هاند ميد حسب الطلب. اختار قطعتك، واطلبها عبر واتساب. السعر والشحن يُؤكَّدان قبل التنفيذ.">
+<meta property="og:image" content="assets/cardigan-navy-baby.jpg">
+<link rel="icon" type="image/png" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Store","name":"REHAN STORE","description":"Handmade crochet, made to order.","areaServed":"EG","telephone":"+201027146500"}
+</script>
+</head>
+<body>
+<a class="skip" href="#products">تخطَّ إلى المنتجات</a>
+<header class="header">
+  <div class="wrap header-in">
+    <a class="brand" href="#home" aria-label="REHAN STORE — الرئيسية">
+      <img src="assets/logo.png" alt="شعار REHAN STORE — كرة خيط وإبرة كروشيه" width="48" height="48">
+      <span><strong>REHAN STORE</strong><small>HANDMADE CROCHET · MADE TO ORDER</small></span>
+    </a>
+    <nav class="nav" aria-label="التنقل الرئيسي">
+      <a href="#home">الرئيسية</a><a href="#products">المنتجات</a><a href="#custom">اطلب تصميمك</a><a href="#how">طريقة الطلب</a><a href="#contact">تواصل معنا</a>
+    </nav>
+    <div class="header-actions">
+      <button id="installBtn" class="btn ghost small" hidden>⬇ تثبيت التطبيق</button>
+      <button id="cartBtn" class="btn cart-btn" aria-label="سلة المشتريات">🛒 السلة <span id="cartCount" class="count">0</span></button>
+    </div>
+  </div>
+  <p class="topbar">تفاصيل مصنوعة بحب · الشحن متاح لجميع محافظات مصر · كل قطعة تُصنع حسب طلبك</p>
+</header>
+<main id="home">
+  <section class="hero wrap">
+    <div class="hero-text">
+      <p class="eyebrow">HANDMADE CROCHET · MADE TO ORDER</p>
+      <h1>قطعة تشبهك…<br>صُنعت بحب</h1>
+      <p class="lead">كروشيه وهاند ميد بتفاصيل تختارها بنفسك. كل قطعة تتنفّذ حسب اللون والمقاس اللي يناسبك — مش منتج جاهز على الرف.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="#products">اكتشف المنتجات ←</a>
+        <a class="btn outline" href="#custom">اطلب تصميمك الخاص</a>
+      </div>
+      <ul class="trust"><li>🧶 صُنع يدوي 100%</li><li>🎨 اللون والمقاس من اختيارك</li><li>🚚 شحن لكل محافظات مصر</li></ul>
+    </div>
+    <div class="hero-img">
+      <img src="assets/cardigan-navy-baby.jpg" alt="جاكيت بيبي كحلي بغطاء رأس بأذني دب — كروشيه هاند ميد من REHAN STORE" width="900" height="1057" fetchpriority="high">
+      <span class="badge">الأكثر طلباً · جاكيت البيبي الكحلي</span>
+    </div>
+  </section>
+
+  <section id="products" class="wrap section">
+    <div class="section-head">
+      <h2>اختار قطعتك المفضلة</h2>
+      <p>مجموعة من المنتجات اليدوية — السعر والتوافر يُؤكَّدان معاك قبل التنفيذ، ومفيش أي سعر منشور هنا.</p>
+    </div>
+    <div class="toolbar">
+      <label class="search">🔍 <input id="searchInput" type="search" placeholder="ابحث عن قطعة… مثلاً: كارديجان، قفازات، بيبي" aria-label="ابحث في المنتجات"></label>
+      <div class="filters" role="group" aria-label="تصفية حسب التصنيف">
+        <button data-filter="all" class="chip active">الكل</button>
+        <button data-filter="cardigan" class="chip">كارديجان وبلوفرات</button>
+        <button data-filter="kids" class="chip">أطفال</button>
+        <button data-filter="accessories" class="chip">إكسسوارات</button>
+        <button data-filter="decor" class="chip">ديكور</button>
+      </div>
+    </div>
+    <div id="productGrid" class="grid" aria-live="polite"></div>
+    <p id="noResults" class="no-results" hidden>مفيش نتيجة مطابقة — جرّب كلمة تانية، أو <a href="#custom">اطلب تصميمك الخاص</a>.</p>
+  </section>
+
+  <section id="custom" class="wrap section custom">
+    <div class="custom-text">
+      <p class="eyebrow">MADE JUST FOR YOU</p>
+      <h2>عندك فكرة في خيالك؟</h2>
+      <p>احكيلنا عن القطعة اللي نفسك فيها. هنراجع الطلب ونتواصل معاك لتأكيد التفاصيل ومدة التنفيذ — قبل ما تدفع أي حاجة.</p>
+      <ol class="mini-steps"><li>املأ التفاصيل تحت</li><li>الطلب بيتبعت واتساب برسالة جاهزة</li><li>نأكد معاك السعر والشحن وموعد التجهيز</li></ol>
+    </div>
+    <form id="customForm" class="card form">
+      <label>نوع القطعة <input name="type" required placeholder="مثلاً: كارديجان، بلوفر، سكارف…"></label>
+      <label>اللون المفضل <input name="color" required placeholder="مثلاً: بيج، كحلي، وردي…"></label>
+      <label>المقاس أو العمر <input name="size" required placeholder="مثلاً: مقاس M، أو عمر سنة"></label>
+      <label>تفاصيل الفكرة <textarea name="details" rows="3" placeholder="اكتب أي تفاصيل: الغرزة، الأزرار، الإضافات…"></textarea></label>
+      <div class="form-actions">
+        <button type="submit" class="btn primary">اطلب تصميمك عبر واتساب</button>
+        <button type="button" id="addCustomToCart" class="btn outline">أضفها للسلة أولاً</button>
+      </div>
+      <p class="hint">هيتفتح واتساب برسالة فيها تفاصيل طلبك لتأكيده. الطلبات ما بتتحفظش في أي قاعدة بيانات.</p>
+    </form>
+  </section>
+
+  <section id="how" class="wrap section">
+    <h2>طريقة الطلب — من الاختيار لحد تأكيد التفاصيل</h2>
+    <div class="steps">
+      <article><span>1</span><h3>اختار</h3><p>تصفح المنتجات وحدد القطعة واللون والمقاس والكمية.</p></article>
+      <article><span>2</span><h3>ابعت طلبك</h3><p>من السلة أو مباشرة على واتساب — رسالة جاهزة بكل التفاصيل.</p></article>
+      <article><span>3</span><h3>أكّد التفاصيل</h3><p>نتواصل معاك لتأكيد السعر والشحن وموعد التجهيز، وبعدين نبدأ التنفيذ.</p></article>
+    </div>
+  </section>
+
+  <section id="contact" class="wrap section contact">
+    <p class="eyebrow">WE'D LOVE TO HEAR FROM YOU</p>
+    <h2>خلينا نعمل حاجة مميزة ليك</h2>
+    <p>للاستفسارات والطلبات والتصميمات الخاصة</p>
+    <a class="btn primary big" href="https://wa.me/201027146500?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D9%82%D8%B7%D8%B9%D8%A9%20%D9%85%D9%86%20REHAN%20STORE" target="_blank" rel="noopener">راسلنا على واتساب</a>
+    <p class="hint">واتساب: 01027146500 · الشحن متاح لجميع محافظات مصر</p>
+  </section>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <img src="assets/logo.png" alt="" width="40" height="40">
+    <p><strong>REHAN STORE</strong> · HANDMADE CROCHET · MADE TO ORDER</p>
+    <p>© <span id="year"></span> جميع الحقوق محفوظة — كل قطعة تُصنع حسب الطلب.</p>
+  </div>
+</footer>
+
+<dialog id="productDialog" class="dialog">
+  <form method="dialog"><button class="close" aria-label="إغلاق">✕</button></form>
+  <div id="dialogBody"></div>
+</dialog>
+
+<div id="cartOverlay" class="overlay" hidden></div>
+<aside id="cartDrawer" class="drawer" aria-label="سلة المشتريات" hidden>
+  <div class="drawer-head">
+    <h2>🛒 سلة مشترياتك</h2>
+    <button id="closeCart" class="close" aria-label="إغلاق السلة">✕</button>
+  </div>
+  <p class="hint">السعر النهائي ومصاريف الشحن حسب المحافظة يُؤكَّدان معاك قبل اعتماد الطلب.</p>
+  <div id="cartItems"></div>
+  <form id="checkoutForm" class="form">
+    <label>الاسم بالكامل <input name="name" required autocomplete="name"></label>
+    <label>رقم الهاتف <input name="phone" required inputmode="tel" pattern="[0-9+ ]{11,15}" title="اكتب رقم هاتف صحيح" autocomplete="tel" placeholder="01xxxxxxxxx"></label>
+    <label>المحافظة
+      <select name="gov" required>
+        <option value="" selected>اختار المحافظة</option>
+        <option>القاهرة</option><option>الجيزة</option><option>الإسكندرية</option><option>الدقهلية</option><option>الشرقية</option><option>الغربية</option><option>المنوفية</option><option>القليوبية</option><option>كفر الشيخ</option><option>دمياط</option><option>بورسعيد</option><option>الإسماعيلية</option><option>السويس</option><option>الفيوم</option><option>بني سويف</option><option>المنيا</option><option>أسيوط</option><option>سوهاج</option><option>قنا</option><option>الأقصر</option><option>أسوان</option><option>البحر الأحمر</option><option>الوادي الجديد</option><option>مطروح</option><option>شمال سيناء</option><option>جنوب سيناء</option>
+      </select>
+    </label>
+    <label>العنوان بالتفصيل <input name="address" required autocomplete="street-address"></label>
+    <label>ملاحظات (اختياري) <textarea name="notes" rows="2"></textarea></label>
+    <button type="submit" class="btn primary big">إرسال الطلب عبر واتساب</button>
+    <button type="button" id="copyOrder" class="btn outline">نسخ تفاصيل الطلب</button>
+    <button type="button" id="clearCart" class="btn ghost">تفريغ السلة</button>
+  </form>
+</aside>
+
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+<script src="app.js"></script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(()=>{}));
+}
+</script>
+</body>
+</html>
